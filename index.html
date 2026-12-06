@@ -279,6 +279,15 @@ a:focus-visible,button:focus-visible{outline-color:var(--lime)}
 .contact-data .phone-button{display:flex;width:100%;box-sizing:border-box}
 .contact-data .social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;justify-content:normal}
 .contact-data .social .social-button{width:100%;min-width:0;height:48px;margin:0;box-sizing:border-box}
+.room-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.room-gallery figure{grid-column:span 2;min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:#fff;box-shadow:0 8px 24px #30231c0b}
+.room-gallery figure:nth-child(n+4){grid-column:span 3}
+.room-gallery a{display:block;background:var(--paper)}
+.room-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.room-gallery figcaption{padding:12px 16px;color:var(--ink);font-size:.88rem;font-weight:650}
+.room-gallery-note{margin:16px 0 0;color:var(--muted);font-size:.8rem}
+@media(max-width:820px){.room-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.room-gallery figure,.room-gallery figure:nth-child(n+4){grid-column:auto}}
+@media(max-width:600px){.room-gallery{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -307,7 +316,14 @@ a:focus-visible,button:focus-visible{outline-color:var(--lime)}
 <figure><a href="assets/news-entrance-complete.jpg" target="_blank" rel="noopener"><img src="assets/news-entrance-complete.jpg" alt="看板とガラス扉が整い、完成したたすく整骨院のエントランス" loading="lazy" width="1087" height="1447"></a><figcaption>エントランスが完成しました</figcaption></figure>
 </div><p>エントランスが完成しました。たすく整骨院の看板とロゴが入り、皆さまをお迎えする入口が整いました。11月24日のグランドオープンに向けて、引き続き準備を進めてまいります。</p><p class="construction-note">写真をタップすると大きくご覧いただけます。</p></div></article>
 </div></div></section>
-<section class="section green" id="room"><div class="wrap"><div class="headrow"><div><h2>院内の様子</h2></div></div><div class="room-card"><h3>院内の様子</h3></div></div></section>
+<section class="section green" id="room"><div class="wrap"><div class="headrow"><div><h2>院内の様子</h2></div></div>
+<div class="room-gallery">
+<figure><a href="assets/clinic-reception.jpg" target="_blank" rel="noopener"><img src="assets/clinic-reception.jpg" alt="花が飾られた受付カウンターとスリッパ棚" loading="lazy" width="1477" height="1108"></a><figcaption>受付</figcaption></figure>
+<figure><a href="assets/clinic-treatment-space.jpg" target="_blank" rel="noopener"><img src="assets/clinic-treatment-space.jpg" alt="カーテンで仕切られる施術ベッドと広々とした院内" loading="lazy" width="1477" height="1108"></a><figcaption>施術スペース</figcaption></figure>
+<figure><a href="assets/clinic-exercise-space.jpg" target="_blank" rel="noopener"><img src="assets/clinic-exercise-space.jpg" alt="鏡やマット、バランスボールを備えた運動スペース" loading="lazy" width="1108" height="1477"></a><figcaption>運動スペース</figcaption></figure>
+<figure><a href="assets/clinic-exercise-support-legs.jpg" target="_blank" rel="noopener"><img src="assets/clinic-exercise-support-legs.jpg" alt="マットの上で脚の運動をサポートする佐藤院長" loading="lazy" width="1200" height="1600"></a><figcaption>運動サポートの様子（脚）</figcaption></figure>
+<figure><a href="assets/clinic-exercise-support-arms.jpg" target="_blank" rel="noopener"><img src="assets/clinic-exercise-support-arms.jpg" alt="マットの上で腕の運動をサポートする佐藤院長" loading="lazy" width="1600" height="1200"></a><figcaption>運動サポートの様子（腕）</figcaption></figure>
+</div><p class="room-gallery-note">写真をタップすると大きくご覧いただけます。</p></div></section>
 <section class="section dark" id="faq"><div class="wrap"><div class="headrow"><div><h2>よくある質問</h2></div></div><div class="faq"><details><summary>Q　予約は必要ですか？</summary><p>A　当院は予約優先制です。ご予約いただくと待ち時間が少なくスムーズにご案内できます。当日受付も可能ですので、お気軽にお問い合わせください。</p></details><details><summary>Q　初めてですが、どのくらい時間がかかりますか？</summary><p>A　初回はカウンセリングと検査を行うため、目安として60分ほどお時間をいただきます（内容により前後します）。2回目以降は30〜40分が目安です。</p></details><details><summary>Q　どんな服装で行けば良いですか？</summary><p>A　動きやすい服装がおすすめです（伸縮性のあるトップス・パンツなど）。必要に応じてお着替えをご用意しています。</p></details><details><summary>Q　保険は適用ですか？</summary><p>A　施術内容により保険が適用になります。初回のヒアリング時にお費用についても詳しくご説明いたします。</p></details></div></div></section>
 <section class="section" id="access"><div class="wrap access-grid"><div><h2>たすく整骨院</h2><p class="address"><span class="address-postal">〒543-0013</span><br>大阪府大阪市天王寺区玉造本町8-2<span class="address-building">リバーライズ玉造</span></p><iframe class="address-map" title="住所周辺のGoogleマップ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=〒543-0013+大阪府大阪市天王寺区玉造本町8-2+リバーライズ玉造&amp;output=embed"></iframe><div class="contact-data"><p class="tel"><a class="phone-button" href="tel:0671742344" aria-label="06-7174-2344に電話をかける"><span class="phone-number">☎ 06-7174-2344</span><span class="tel-hint">タップして電話をかける</span></a></p><div class="social"><a class="social-button instagram" href="https://www.instagram.com/tascu_tamatsukuri?dlrf=MWR3NWRsMDBuenR0aQ%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a><a id="line-contact" class="social-button line" href="https://lin.ee/9cV1a2M">LINE</a></div></div></div><div class="hoursbox"><h3>受付時間</h3><div class="hours-table-wrap"><table class="hours"><thead><tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr></thead><tbody><tr><th>8:00〜12:00</th><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>ー</td></tr><tr><th>12:00〜16:00</th><td class="reservation-only">予約のみ</td><td class="reservation-only">予約のみ</td><td>ー</td><td class="reservation-only">予約のみ</td><td class="reservation-only">予約のみ</td><td>ー</td><td>ー</td></tr><tr><th>16:00〜20:00</th><td>●</td><td>●</td><td>ー</td><td>●</td><td>●</td><td>ー</td><td>ー</td></tr></tbody></table></div><p class="scroll-hint hours-scroll-hint">← 横にスクロールできます →</p><div class="footnotes"><p>休診日：日曜、祝日</p><p class="clinic-days-note">※ 水曜、土曜は午前のみ診療<br><span>日、祝　休診</span></p><p>※ 予約優先、飛び込み来院可</p><p>※駐輪場あり</p><p class="parking-note">※当院には駐車場はありません。<br><span>近隣にコインパーキングが数カ所ございます。</span></p><p class="station-note">※ 環状線玉造駅 徒歩２分<br><span>長堀鶴見緑地線玉造駅 徒歩５分</span></p></div></div></div></section>
 </main><footer class="foot"><div class="wrap foot-inner"><address>たすく整骨院<br>〒543-0013 大阪府大阪市天王寺区玉造本町8-2<span class="address-building">リバーライズ玉造</span></address><span class="copyright">© 2026 たすく整骨院. All rights reserved</span></div></footer>
